@@ -167,7 +167,10 @@ Result received = 20
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) --><img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/06c086b9-5534-4d6c-b135-6e610d9fc302" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/9aa2bdad-5093-4cf9-8a22-7e9d4cac4f5f" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/0e8398fb-1bba-4494-93d1-9b98424c2c79" />
+
 
 <br>
 <br>

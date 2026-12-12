@@ -175,7 +175,11 @@ Server replied: Operation completed
 
 ## Output
 
-<!-- Student: paste your output screenshots here (server terminal and client terminal), e.g. ![Output Image](output.png) -->
+<!-- Student: paste your output screenshots here (server terminal and client terminal), e.g. ![Output Image](output.png) --><img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/fae99384-dde4-4714-86ce-d96a9e9478bc" />
+<img width="1912" height="1198" alt="image" src="https://github.com/user-attachments/assets/92a3585e-74de-45f0-af28-9ffe673e555d" />
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/1906189f-f302-43d2-b844-9137a8cdc44f" />
+
+
 
 <br>
 <br>

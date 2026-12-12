@@ -475,7 +475,10 @@ Client exiting...
 
 ## Output
 
-<!-- Student: paste your output screenshots here (server terminal and client terminal), e.g. ![Output Image](output.png) -->
+<!-- Student: paste your output screenshots here (server terminal and client terminal), e.g. ![Output Image](output.png) --><img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/72ffc80f-f527-4963-88a4-50877353291c" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/d5b8a6b1-6328-40d4-a805-8806e5070069" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/7fd45932-b5d8-43cd-bab2-034904aeb967" />
+
 
 <br>
 <br>

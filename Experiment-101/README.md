@@ -113,7 +113,9 @@ Parent PID = 265
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) --><img width="1918" height="1198" alt="Screenshot 2026-12-12 115822" src="https://github.com/user-attachments/assets/70d8656f-e770-449f-b1ca-da3d97062392" />
+
+
 
 <br>
 <br>

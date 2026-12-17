@@ -112,6 +112,6 @@ Interrupt received!
 ---
 
 ## Result
-Thus, a hardware interrupt was successfully handled on the QNX operating system running in a VMware virtual machine using an Interrupt Service Thread. The thread was attached to the interrupt using `InterruptAttachThread()`, waited for it using `InterruptWait()`, displayed "Interrupt received!" for each interrupt, and re-enabled the interrupt using `InterruptUnmask()`..
+Thus, a hardware interrupt was successfully handled on the QNX operating system running in a VMware virtual machine using an Interrupt Service Thread. The thread was attached to the interrupt using `InterruptAttachThread()`, waited for it using `InterruptWait()`, displayed "Interrupt received!" for each interrupt, and re-enabled the interrupt using `InterruptUnmask()`.
 
 ---

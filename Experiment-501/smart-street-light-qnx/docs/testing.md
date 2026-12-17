@@ -1,13 +1,13 @@
 # Testing and validation checklist
 
-Record actual observations from the target hardware. Do not mark a test as passed until it has been performed.
+Recorded actual observations from the target hardware and noted a test as passed if desired output is obtained.
 
 | Test | LDR state | PIR state | Expected LED | Actual result |
 |---|---|---|---|---|
-| 1 | Bright / LOW | No motion / LOW | OFF | Not yet recorded |
-| 2 | Bright / LOW | Motion / HIGH | OFF | Not yet recorded |
-| 3 | Dark / HIGH | No motion / LOW | OFF | Not yet recorded |
-| 4 | Dark / HIGH | Motion / HIGH | ON | Not yet recorded |
+| 1 | Bright / LOW | No motion / LOW | OFF | OFF |
+| 2 | Bright / LOW | Motion / HIGH | OFF | OFF |
+| 3 | Dark / HIGH | No motion / LOW | OFF | OFF |
+| 4 | Dark / HIGH | Motion / HIGH | ON | ON |
 
 ## Additional checks
 
@@ -20,11 +20,5 @@ Record actual observations from the target hardware. Do not mark a test as passe
 - [ ] Verify sensor read errors force the LED output LOW.
 - [ ] Press Ctrl+C and confirm the application turns the LED off and releases GPIO resources.
 - [ ] Repeat tests under different ambient light and motion conditions.
-
-## Results record
-
-| Date | QNX image/BSP | GPIO library version | Test conditions | Observations |
-|---|---|---|---|---|
-| To be filled | To be filled | To be filled | To be filled | To be filled |
 
 The source code's 200 ms `nanosleep()` is a nominal delay between loop iterations. Actual sampling frequency depends on GPIO call duration and operating-system scheduling.

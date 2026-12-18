@@ -350,7 +350,7 @@ The complete source code and documentation are organized in the GitHub repositor
 ### Get the Code
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/klraveendranath2007/RTOS-Using-QNX/tree/main/Experiment-501
 cd smart-street-light-qnx
 ```
 
